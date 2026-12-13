@@ -1,11 +1,11 @@
 ## Olá, eu sou o Carlos 👋
 
-Estudante de **Análise e Desenvolvimento de Sistemas** na **Universidade Católica de Brasília (UCB)** e **Técnico em Informática** pela **Escola Técnica de Brasília (ETB)**. Moro em Brasília (DF) e tenho foco em **desenvolvimento front-end**.
+Estudante de **Análise e Desenvolvimento de Sistemas** na **Universidade Católica de Brasília (UCB)** e **Técnico em Informática** pela **Escola Técnica de Brasília (ETB)**. Moro em Brasília (DF) e tenho foco em **desenvolvimento de sistemas**.
 
 - 💻 Desenvolvo com HTML, CSS e JavaScript e uso ferramentas de IA no meu fluxo de trabalho
 - 📚 Estudando agora: TypeScript, React, Next.js e Tailwind CSS
 - 🎓 Na faculdade: lógica de programação em C e sistemas computacionais
-- 🔎 Procurando estágio ou vaga júnior em desenvolvimento
+- 🔎 Procurando estágio ou vaga júnior
 
 ### 🛠️ Tecnologias
 
@@ -22,6 +22,6 @@ Estudante de **Análise e Desenvolvimento de Sistemas** na **Universidade Catól
 
 **[Sistema de gestão para igreja](https://github.com/carlos173663/sistema-gestao-igreja)**: meu TCC do curso técnico. Sistema web em Java (Servlets/JSP) e MySQL, com login seguro, controle de acesso por perfil, agenda de eventos, ministérios e escalas de voluntários.
 
-### 📫 Contato
+### 📫 Contato:(61)9 9917-7596
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlosmiguel-dev)
